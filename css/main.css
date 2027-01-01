@@ -200,7 +200,7 @@ section h2, section h3 { color: var(--ink); letter-spacing: -0.025em; }
 section .lead { color: #d2dfe5; line-height: 1.8; }
 section p, section li { color: var(--muted); }
 .card {
-  height: 100%;
+  height: auto;
   border: 1px solid var(--line);
   border-radius: 18px;
   background: var(--surface);
