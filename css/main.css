@@ -306,3 +306,8 @@ section p, section li { color: var(--muted); }
     transition-duration: 0.01ms !important;
   }
 }
+
+@media (min-width: 992px) {
+  .navbar > .container { flex-direction: row-reverse; }
+  .navbar .navbar-collapse { flex-grow: 0; }
+}
